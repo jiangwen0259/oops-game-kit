@@ -14,7 +14,7 @@ import { DemoViewComp } from "../../account/view/DemoViewComp";
 import { smc } from "../../common/SingletonModuleComp";
 import { Initialize } from "../Initialize";
 
-const { ccclass, property } = _decorator;
+const { ccclass } = _decorator;
 
 /** 游戏资源加载 */
 @ccclass('LoadingViewComp')

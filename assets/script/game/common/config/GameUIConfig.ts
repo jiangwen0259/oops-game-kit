@@ -1,7 +1,7 @@
 /*
  * @Date: 2021-08-12 09:33:37
  * @LastEditors: dgflash
- * @LastEditTime: 2023-02-15 09:38:36
+ * @LastEditTime: 2026-04-10 00:00:00
  */
 
 import { LayerType } from "db://oops-framework/core/gui/layer/LayerEnum";
@@ -13,10 +13,13 @@ export enum UIID {
     Alert,
     /** 确认弹出窗口 */
     Confirm,
+    /** 游戏主界面 */
+    Demo,
 }
 
 /** 打开界面方式的配置数据 */
 export var UIConfigData: { [key: number]: UIConfig } = {
     [UIID.Alert]: { layer: LayerType.Dialog, prefab: "common/prefab/alert" },
     [UIID.Confirm]: { layer: LayerType.Dialog, prefab: "common/prefab/confirm" },
+    [UIID.Demo]: { layer: LayerType.UI, prefab: "gui/demo/demo" }
 }
